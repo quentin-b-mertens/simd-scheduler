@@ -1,0 +1,9 @@
+# simd-scheduler (quentin-b-mertens) local ignores
+*.db
+*.sqlite
+.env.*.local
+*.bak
+*.swp
+*.log
+.DS_Store
+coverage/
